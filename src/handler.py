@@ -2,10 +2,15 @@
 import os
 import traceback
 import requests
+from dotenv import load_dotenv
+
+load_dotenv()
+
 from ai_triage import generate_triage_guide
 
 GITHUB_TOKEN = os.environ["GITHUB_TOKEN"]
-GITHUB_REPO = os.environ["GITHUB_REPO"]  # 例: "your-username/sre-alert-triage-assistant"
+GITHUB_REPO = os.environ["GITHUB_REPO"]
+# ...以下同じ...
 GITHUB_API = f"https://api.github.com/repos/{GITHUB_REPO}/issues"
 HEADERS = {
     "Authorization": f"Bearer {GITHUB_TOKEN}",

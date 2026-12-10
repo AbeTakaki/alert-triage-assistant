@@ -4,6 +4,9 @@ import json
 import os
 from pathlib import Path
 import boto3
+from dotenv import load_dotenv
+
+load_dotenv()  # .env が存在すれば読み込み、Lambda上（ファイルなし）では何もしない
 
 REGION = os.environ.get("AWS_REGION", "ap-northeast-1")
 BUCKET_NAME = os.environ["KNOWLEDGE_S3_BUCKET"]
