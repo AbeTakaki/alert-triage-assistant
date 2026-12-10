@@ -1,1 +1,14 @@
-// # ダミー過去障害・対応履歴
+[
+  {
+    "id": "INC-101",
+    "title": "[Alert] web-prod-01 CPU utilization > 85%",
+    "status": "Closed",
+    "resolution": "毎日03:00のログローテーションおよび集計バッチによる一時的なCPUスパイクと判明。サービス影響なしのため、CloudWatch Alarmの評価期間を5分から15分へ延長して収束。"
+  },
+  {
+    "id": "INC-102",
+    "title": "[Alert] db-prod-master CPU utilization > 90%",
+    "status": "Closed",
+    "resolution": "本番DBでのインデックス未設定クエリによるCPU張り付き。オンコールへ即時エスカレーションし、対象クエリのキルとインデックス追加を実施。"
+  }
+]
